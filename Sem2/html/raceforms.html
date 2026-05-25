@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+
+<body>
+    <h1><b>Race Registration! </b></h1>
+    <form action="https://www.google.com/search">
+        <div>
+            <label for="name">First Name</label>
+            <input type="text" required id="name" name="firstname">
+            <label for="sname">Last Name </label>
+            <input type="text" name="secondname" id="sname" required>
+        </div>
+        <h2>Select a Race:</h2>
+        <p><input type="radio" id="5k" name="run">
+            <label for="5k">Full Run 5k</label>
+        </p>
+        <p><input type="radio" id="6k" name="run">
+            <label for="6k">Half Marathon</label>
+        </p>
+        <p><input type="radio" id="6k" name="run">
+            <label for="7k">Full Marathon</label>
+        </p>
+        <p>
+            <label for="email">Email</label>
+            <input type="email" required id="email" name="email">
+            <label for="password">Password</label>
+            <input type="password" id="password" required name="password">
+
+        </p>
+        <label for="age">Select Age Group</label> <!--to make heading -->
+        <select name="age" id="age"> <!--to make that option design shit-->
+            <option value="under 18">under 18</option> <!--these are the option you will se to choose-->
+            <option value="18-30">18-30</option> <!--these are the option you will se to choose-->
+            <option value="30 above">30 above</option>
+        </select><!--these are the option you will se to choose-->
+        <p><button>Register!</button></p>
+    </form>
+</body>
+
+</html>

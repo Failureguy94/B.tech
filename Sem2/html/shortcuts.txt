@@ -1,0 +1,18 @@
+ctrl+shift+p -->serach bar
+shift+alt+f || ctrl+s-->format document
+! +enter
+letsgo --> #include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+    while (t--) {
+        // logic here
+    }
+    return 0;
+}
+ maddy--> ios_base::sync_with_stdio(false);
+ cin.tie(NULL);
+------>>>typdef long long int lli;
+To replicate lines ---> shift+alt+pgUp/pgDn

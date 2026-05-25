@@ -1,0 +1,45 @@
+1. MNG   > 1 - - 1 - 1 1 - - 1 1 1 0 1 1 1 0 0 0 0 1 0 0 0 - 1 | 1 1 - - - - - | 0 0 | 0 0 0 0
+2. AP    > 0 1 1 1 1 1 - 0 1 - 1 1 - 1 - - 0 0 | 1 0 0 0 0 1 1 | - - - 1 1 - - | 0 0 | 0 0 0 0 
+3. DS    > 0 0 1 0 1 - 1 1 - 1 - - - 1 1 1 1 0 1 - 1 0 1 0 - - | - - 1 1 - 1 1 | 0 0 | 1 0 0 1 1
+4. Comsk > 1 0 0 - 0 0 1 1 1 - - - - 1 - - 0 0 0 0 - 0 - - - - | 1 1 - - - - - | 0 0 | - - - - -
+5. Maths > 1 - 0 1 0 0 0 0 1 0 0 1 0 0 0 0 1 1 0 0 0 0 1 1 1 1 | 1 - - - - - - | 0 0 | 0 1 0 0 
+6. DE    > 1 - - 1 1 - - - - - - 1 1 - - - - - 1 1 1 - - - 0 0 | - - - - 1 - - | 0 0 | 0 1 1 0
+ 
+1/9/25                                                                         MahaShivratri
+
+https://dorahacks.io/
+
+
+https://buidlbox.io/
+
+https://devfolio.co/discover
+ 5.75.2
+
+
+
+Maths
+HK das -517
+crezy -329,333
+ 
+AP
+udemy-html
+
+DS=>sorting algorithm
+yt
+
+DE 
+link
+
+De me binary before decimal points niche se uppar aur after decimal points uppar se niche 
+
+solidity - 1 
+maths hk das - 1 
+Ds datastruct video - 1 1
+consk topic find - 1  
+ap 1 section - 1
+
+
+kisi bhi 10 binary number ko jiske base()x me nikalna hai toh phir tum log utne pair banao
+agar number diya hai aur usse alag base me nikalna hai toh divide krte jao uss base waali value se
+kisi bhi base x value ko agar hume binary me convert krna hai toh base^i se add krte jao for ex 16^0+16^1 abb isko further tum binary me convert krlena using division 
+

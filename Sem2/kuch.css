@@ -1,0 +1,15 @@
+div{
+    .center {
+        margin-left: auto;
+        margin-right: auto;
+      }
+        border: 15px solid rgb(49, 211, 92);
+            background-color: rgb(126, 126, 174);
+            margin-top:20px;
+            margin-left:120px;
+            margin-right:20px;
+            margin-bottom:100px;
+            height: 300px;;
+            width: 300px;
+            padding:50px;
+}

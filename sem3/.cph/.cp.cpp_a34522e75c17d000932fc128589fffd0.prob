@@ -1,0 +1,1 @@
+{"name":"Local: cp","url":"c:\\Users\\sarth\\OneDrive\\Desktop\\sem3\\cp.cpp","tests":[{"id":1754047451501,"input":"3\n2 1\n8 3\n65 43","output":"3\n899171636\n38330886"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\sarth\\OneDrive\\Desktop\\sem3\\cp.cpp","group":"local","local":true}

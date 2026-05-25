@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table cellpadding="3" border="1" >
+        <tr>
+            <th>Header coloumn 1</th>
+            <th>Header coloumn 2</th>
+            <th>Header coloumn 3</th>
+            <th>Header coloumn 4</th>
+        </tr>
+        <tr>
+            <td>Row 2-item 1</td>
+            <td>Row 2-item 2</td>
+            <td rowspan="2"><h4><b>Row 2:Nested Table 1</b></h4>
+             <table border="1">
+                <tr>
+                    <td>Row 1 Header</td>
+                    <td>item</td>
+                </tr>
+                <tr>
+                    <td>Row 2 Header</td>
+                    <td>item</td>
+                </tr>
+                <tr>
+                    <td>Row 3 Header</td>
+                    <td>item</td>
+                </tr>
+             </table>                 </td>
+             <td>Row 2-item 4<br> A second line</td>
+        </tr>
+        <tr>
+        <td cellpadding="4"><b> <h4>Row 3: Nested Table 2</h4></b><br>
+            <table border="1">
+                <tr>
+                    <td><b>Row 1 Header</b></td>
+                    <td>item</td>
+                </tr>
+                <tr>
+                    <td><b>Row 2 Header</b></td>
+                    <td>item</td>
+                </tr>
+            </table>
+        </td>
+        <td>Row 3 -Item 2</td>
+        <td  rowspan="2" colspan="8">Row 3 -Item 3</td>
+    </tr>
+    <tr><td>Row 4 -Item 1</td>
+   <td>Row 4 -Item 2</td>
+  <td>Row 4 -Item 3</td></tr>
+   <tr><td colspan="5">Row 5 -Last Row of outer table</td></tr>
+    </table>
+</body>
+</html>

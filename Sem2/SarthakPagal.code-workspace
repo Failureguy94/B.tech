@@ -1,0 +1,44 @@
+{
+	"folders": [
+		{
+			"name": "CSES",
+			"path": "../CSES"
+		},
+		{
+			"name": "cpp",
+			"path": "../cpp"
+		},
+		{
+			"name": "html",
+			"path": "../html"
+		},
+		{
+			"name": "sem",
+			"path": "../../../anaconda3/Lib/site-packages/nltk/sem"
+		},
+		{
+			"name": "CSS",
+			"path": "../CSS"
+		},
+		{
+			"name": "Sem2",
+			"path": "."
+		},
+		{
+			"name": "Web3",
+			"path": "../Web3"
+		},
+		{
+			"name": "lib",
+			"path": "../lib"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ostream": "cpp",
+			"random": "cpp",
+			"iostream": "cpp"
+		},
+		"liveServer.settings.multiRootWorkspaceName": "New folder (2)"
+	}
+}

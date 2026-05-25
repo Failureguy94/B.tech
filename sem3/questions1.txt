@@ -1,0 +1,12 @@
+        write a c program to compare two 2 string using pointers(donot use any std lib function)
+        writite a c program to perfrom follwing actions 
+        1. a,b,c find largestusing ternary
+        2. find factorial of a number 
+        3.find if its prime or not
+        4.exceute
+        write a c programt input basic salary ofan employee and calculate the gross slary according tofollowing conditions
+        1.ifbasic salary <=10000 then HRA is 20 percent and DA is 80 percent
+        2.if basic salary is bw 10k-20k then hrA IS 25 AND DA IS 90 PERCENT
+        3.if basic salry >=20k+1 then HRA 30and DA is 95 percent
+        write a pro to print allarmsstrong number between 1 to 1000 use function
+        write fibonacci upto n numbers

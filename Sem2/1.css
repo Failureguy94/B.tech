@@ -1,0 +1,82 @@
+body {
+
+font-family: Tahoma, Arial, sans-serif;
+font-size: 13px;
+color: black;
+/* background: rgb(101, 255, 127); */
+margin: 8px;
+background-image:url("https://c4.wallpaperflare.com/wallpaper/972/874/522/couple-lovers-love-umbrella-wallpaper-preview.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+}
+h1{
+    border: solid 2px red;
+font-size: 19px;
+margin-top: 0px;
+margin-bottom: 5px;
+border-bottom: 1px solid black
+}
+.shaded {
+margin-left:50px
+}
+button{
+   
+    /* a:visited{
+        color:rgb(191, 100, 83);
+    }
+    p:hover,a:hover{
+        background-color:red
+    } */
+    border-radius:100px;
+    /* box-shadow:100px; */
+    width:150px;
+    height: 150px;
+    /* border */
+    font-size:larger;
+    position:relative;
+    margin-left:220px;
+background-color: pink;
+
+}
+img{
+    height: 100px;
+    width:100px;
+    background-size: cover;
+}
+h2{
+    a:visited{
+        color:rgb(221, 255, 0);
+    }
+    a:link{
+        color:purple;
+    }
+    a{
+        text-decoration:none;
+    }
+
+}
+#para1{
+  color:rgb(242, 18, 216);
+}
+#para2{
+    font-size:60px;
+    text-align:center;
+    font-weight:bold;
+    color:rgb(243, 8, 153);
+    margin-left: 50px;
+    margin-top: 150px;;
+}
+marquee{
+    font-family:cursive;
+    color:rgb(220, 3, 126);
+    font-size : 150px;
+    font-style:italic;
+    font-variant:small-caps;
+   
+    
+}
+#g3{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:blue;
+    font-variant:small-caps;
+}

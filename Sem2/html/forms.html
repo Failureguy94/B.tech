@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms demo</title>
+</head>
+
+<body>
+    <h1>Forms</h1>
+    <form action="tacos">
+        <p>
+            <label for="username">Enter the Username:</label>
+            <input id="username" type="datetime" placeholder="useranme" name="username">
+        </p>
+        <p>
+            <label for="name">Enter Love</label>
+            <input id="name" type="usesrname" placeholder="enter the love" name="83">
+        </p>
+        <p>
+            <label for="password">Enter the password:</label>
+            <input id="password" type="password" placeholder="password" name="password">
+        </p>
+        <p>
+            <label for="number"> Enter the Age:</label>
+            <input id="number" type="number" placeholder="age" name="age">
+        </p>
+        <p>
+            <label for="color">Enter the color</label>
+            <input id="color" type="color" name="color">
+        </p>
+        <p>
+            <label> Enter the time:
+                <input id="time" type="time" placeholder="time" name="time">
+            </label>
+        </p>
+        <button>Submit</button>
+
+    </form>
+    <p>
+    <form action="https://www.google.com/search">
+        <label for="q"> Search Anything:</label>
+        <input type="text" placeholder="Search" name="q" id="q">
+        <p><button>Enter</button></p>
+        </p>
+    </form>
+    <h2>checkbox</h2>
+    <form action="tacos">
+
+        <input type="checkbox" id="agree" name="agree" checked>
+        <label for="agree">Agree this</label>
+        <p>
+            <label for="XS">XS</label>
+            <input type="radio" name="size" id="XS" value="XS">
+            <label for="L">L</label>
+            <input type="radio" name="size" id="L" value="L">
+            <label for="S">S</label>
+            <input type="radio" name="size" id="S" value="S">
+        </p>
+        <p><label for="name">enter the entree</label>
+            <select name="food" id="name">
+                <option value="veg">Vegitarian</option>
+                <option value="pizza">pizza</option>
+                <option value="fish">fish</option>
+            </select>
+        </p>
+        <label for="cheese">Enter cheese Level:</label>
+        <input type="range" id="cheese" name="cheese" step="2" value="5" min="0" max="10">
+        <p>
+            <label for="requests">Any Suggestions?</label>
+            <br>
+            <textarea id="requests" name="Suggestions" rows="10" col="40" placeholder="Type something here"></textarea>
+        </p>
+        <button>Submit</button>
+    </form>
+    <form action="chicken.html">
+        <label for="first">Enter the name:</label>
+        <input type="text" id="first" maxlength="20" minlength="5" required>
+        <button>Submit</button>
+        <label for="password">Enter the password:</label>
+        <input type="password" required id="password">
+    </form>
+</body>
+
+</html>
